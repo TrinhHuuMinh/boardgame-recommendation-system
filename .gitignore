@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Trained binary model artifacts (reproducible via `python -m scripts.train`)
+artifacts/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/

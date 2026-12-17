@@ -1,0 +1,9 @@
+cluster_id,persona,game_count,share_pct,avg_complexity,median_play_time,avg_rating,top_mechanics,top_categories,exemplar_games
+0,Wargame / Modern Warfare,1799,8.8,2.82,120,6.82,"Dice Rolling, Hexagon Grid, Simulation","Wargame, Modern Warfare, Napoleonic","Twilight Struggle, Risk, Diplomacy"
+1,Card Game / Party Game,5541,27.2,1.62,30,6.24,"Hand Management, Set Collection, Card Drafting","Card Game, Party Game, Humor","7 Wonders, Dominion, Ticket to Ride"
+2,Children's Game / Action / Dexterity,1378,6.8,1.18,20,5.62,"Roll / Spin and Move, Dice Rolling, Memory","Children's Game, Action / Dexterity, Animals","The Game of Life, PitchCar, Battleship"
+3,Abstract Strategy / Card Game,1365,6.7,1.93,30,6.3,"Tile Placement, Pattern Building, Grid Movement","Abstract Strategy, Card Game, Puzzle","Azul, Patchwork, Hive"
+4,Wargame / World War II,407,2.0,2.91,180,6.66,"Dice Rolling, Hexagon Grid, Simulation","Wargame, World War II, Modern Warfare","Memoir '44, Wings of War: Famous Aces, Advanced Squad Leader"
+5,Economic / City Building,3383,16.6,2.42,60,6.61,"Tile Placement, Area Majority / Influence, Set Collection","Economic, City Building, Card Game","Carcassonne, Catan, Terraforming Mars"
+6,Wargame / World War II,1097,5.4,2.92,180,6.98,"Hexagon Grid, Dice Rolling, Simulation","Wargame, World War II, World War I","Axis & Allies, Axis & Allies, Combat Commander: Europe"
+7,Dice / Fantasy,5373,26.4,1.95,45,6.39,"Dice Rolling, Variable Player Powers, Cooperative Game","Dice, Fantasy, Fighting","Pandemic, King of Tokyo, Gloomhaven"

@@ -1,0 +1,5 @@
+Model,Mechanics Jaccard@10,Category Overlap@10,Held-out Family Hit@10,Complexity MAE@10,Intra-List Diversity@10,Catalog Coverage (%),Latency (ms/query)
+1. Baseline (TF-IDF Cosine),0.5851,0.7737,0.7009,0.5354,0.3564,20.0,1.8
+2. v1 Prototype (Hard-Cluster SVD),0.4423,0.7035,0.7055,0.4129,0.361,15.99,4.46
+3. v2 Hybrid SVD (Balanced + Global),0.4991,0.7433,0.7489,0.4426,0.3063,18.32,4.68
+4. v3 Final (Hybrid SVD + MMR),0.4985,0.7439,0.7489,0.442,0.3162,18.54,5.72
